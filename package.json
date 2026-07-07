@@ -1,0 +1,25 @@
+{
+  "name": "zc-ai-chat",
+  "version": "1.0.0",
+  "description": "Zc AI Chat powered by Gemini",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "ai",
+    "gemini",
+    "chat",
+    "nodejs"
+  ],
+  "author": "Muhammadaziz",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
